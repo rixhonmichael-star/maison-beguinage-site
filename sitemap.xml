@@ -1,8 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://maison-beguinage.com/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://maison-beguinage.com/en/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://maison-beguinage.com/nl/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://maison-beguinage.com/es/</loc><lastmod>2026-12-24</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://maison-beguinage.com/</loc><lastmod>2026-12-26</lastmod>
+  <image:image><image:loc>https://maison-beguinage.com/assets/hero_suite.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g13_family.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_001.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_002.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_101.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_102.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_103.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_201.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_202.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_203.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_301.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/room_302.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g01_suite.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g04_facade.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g02_balcony.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g07_bath.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g05_bed.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g08_street.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g06_stair.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g09_terrace.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g10_bunk.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g14_mirror.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g11_room203.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g16_facadefull.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g12_coffee.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/g03_hero.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/facade.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/street.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/balcony_detail.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/balcony.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/stair.jpg</image:loc></image:image>
+  <image:image><image:loc>https://maison-beguinage.com/assets/bath.jpg</image:loc></image:image>
+</url>
+<url><loc>https://maison-beguinage.com/en/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://maison-beguinage.com/nl/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://maison-beguinage.com/es/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://maison-beguinage.com/equipes-bruxelles.html</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://maison-beguinage.com/en/group-accommodation-brussels.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
